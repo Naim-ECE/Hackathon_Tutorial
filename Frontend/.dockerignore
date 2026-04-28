@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+README.md
+.env
+.env.local
+.DS_Store
+.vscode
+.idea
+src
+public
+eslint.config.js
+vite.config.js
+index.html
+coverage
+.nyc_output
