@@ -8,10 +8,6 @@ README.md
 .DS_Store
 .vscode
 .idea
-src
-public
-eslint.config.js
-vite.config.js
-index.html
 coverage
 .nyc_output
+dist
